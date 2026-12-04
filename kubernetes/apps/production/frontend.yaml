@@ -41,7 +41,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: frontend
-          image: ghcr.io/cypm92/beciencia-frontend:sha-d02408b57c8a0a048bbaf8ba4c3678807e53019c
+          image: ghcr.io/cypm92/beciencia-frontend:sha-166cdcfa309c53a50c55d86ce8f515e186ffbc14
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
